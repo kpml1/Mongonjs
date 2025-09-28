@@ -1,0 +1,110 @@
+[
+  {
+    "name": "בובה מדברת",
+    "info": "בובה חכמה שמדברת בעברית",
+    "category": "בובות",
+    "img_url": "https://images.pexels.com/photos/3661356/pexels-photo-3661356.jpeg",
+    "price": 100,
+    "Date_created": "2025-09-15T12:00:00Z",
+    "user_id": "user12345"
+  },
+  {
+    "name": "רובוט חכם",
+    "info": "רובוט שמגיב לפקודות קוליות",
+    "category": "רובוטים",
+    "img_url": "https://images.pexels.com/photos/1329061/pexels-photo-1329061.jpeg",
+    "price": 250,
+    "Date_created": "2025-09-16T12:00:00Z",
+    "user_id": "user12345"
+  },
+  {
+    "name": "משחק קופסה",
+    "info": "משחק מהנה לכל המשפחה",
+    "category": "משחקים",
+    "img_url": "https://images.pexels.com/photos/4016510/pexels-photo-4016510.jpeg",
+    "price": 80,
+    "Date_created": "2025-09-17T12:00:00Z",
+    "user_id": "user12346"
+  },
+  {
+    "name": "לגו קלאסי",
+    "info": "ערכת לגו לבנייה חופשית",
+    "category": "הרכבה",
+    "img_url": "https://images.pexels.com/photos/591652/pexels-photo-591652.jpeg",
+    "price": 120,
+    "Date_created": "2025-09-18T12:00:00Z",
+    "user_id": "user12346"
+  },
+  {
+    "name": "אקדח מים",
+    "info": "אקדח מים קיץ איכותי",
+    "category": "משחקי קיץ",
+    "img_url": "https://images.pexels.com/photos/1359367/pexels-photo-1359367.jpeg",
+    "price": 60,
+    "Date_created": "2025-09-19T12:00:00Z",
+    "user_id": "user12347"
+  },
+  {
+    "name": "צעצוע מוזיקלי",
+    "info": "משמיע קולות וכלים מוזיקליים",
+    "category": "מוזיקה",
+    "img_url": "https://images.pexels.com/photos/3662677/pexels-photo-3662677.jpeg",
+    "price": 90,
+    "Date_created": "2025-09-20T12:00:00Z",
+    "user_id": "user12347"
+  },
+  {
+    "name": "סט מטבח לילדים",
+    "info": "כולל סירים, כירים וירקות",
+    "category": "תחפושות",
+    "img_url": "https://images.pexels.com/photos/3661355/pexels-photo-3661355.jpeg",
+    "price": 140,
+    "Date_created": "2025-09-21T12:00:00Z",
+    "user_id": "user12348"
+  },
+  {
+    "name": "כדורגל שולחני",
+    "info": "מיני כדורגל לילדים",
+    "category": "ספורט",
+    "img_url": "https://images.pexels.com/photos/220893/pexels-photo-220893.jpeg",
+    "price": 200,
+    "Date_created": "2025-09-22T12:00:00Z",
+    "user_id": "user12348"
+  },
+  {
+    "name": "מכונית על שלט",
+    "info": "מהירה במיוחד, שלט רחוק",
+    "category": "רכבים",
+    "img_url": "https://images.pexels.com/photos/1194377/pexels-photo-1194377.jpeg",
+    "price": 180,
+    "Date_created": "2025-09-23T12:00:00Z",
+    "user_id": "user12349"
+  },
+  {
+    "name": "פאזל 500 חלקים",
+    "info": "פאזל טבע צבעוני",
+    "category": "הרכבה",
+    "img_url": "https://images.pexels.com/photos/4112557/pexels-photo-4112557.jpeg",
+    "price": 70,
+    "Date_created": "2025-09-24T12:00:00Z",
+    "user_id": "user12349"
+  },
+  {
+    "name": "קוביה הונגרית",
+    "info": "האתגר הקלאסי של כולם",
+    "category": "חידות",
+    "img_url": "https://images.pexels.com/photos/278918/pexels-photo-278918.jpeg",
+    "price": 30,
+    "Date_created": "2025-09-25T12:00:00Z",
+    "user_id": "user12345"
+  },
+  {
+    "name": "בלוני מים מתפוצצים",
+    "info": "100 בלונים שמתמלאים לבד",
+    "category": "משחקי קיץ",
+    "img_url": "https://images.pexels.com/photos/2342213/pexels-photo-2342213.jpeg",
+    "price": 45,
+    "Date_created": "2025-09-26T12:00:00Z",
+    "user_id": "user12346"
+  }
+]
